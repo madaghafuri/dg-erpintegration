@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="ERP Customer Information" />
+			<Item Name="Columns.DgCustomerName.Caption" Value="Customer Name" />
+			<Item Name="Columns.DgERPCustomerCode.Caption" Value="ERP Customer Code" />
+			<Item Name="Columns.DgIdNumber.Caption" Value="Id Number" />
+			<Item Name="Columns.DgIdType.Caption" Value="Id Type (BRN / Passport Number / IC)" />
+			<Item Name="Columns.DgSubscriberType.Caption" Value="Subscriber Type" />
+		</Items>
+	</Group>
+</Resources>

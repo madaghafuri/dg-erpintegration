@@ -1,0 +1,32 @@
+﻿{
+  "Descriptor": {
+    "UId": "f28e6f00-f42e-256d-7c97-4397f80598bf",
+    "PackageVersion": "1.0.0",
+    "Name": "DgERPIntegration",
+    "ModifiedOnUtc": "\/Date(1772158929000)\/",
+    "Maintainer": "Customer",
+    "Description": "NCCF Integration to ERP",
+    "DependsOn": [
+      {
+        "UId": "08e7d958-43de-1164-dd18-338bb28b00c5",
+        "PackageVersion": "1.0.0",
+        "Name": "SolarisCore"
+      },
+      {
+        "UId": "19f28a12-7b51-06e4-d995-d9c5037fb33e",
+        "PackageVersion": "1.0.0",
+        "Name": "ISAIntegrationSetup"
+      },
+      {
+        "UId": "711b996d-5320-4f51-c585-ddb9f647ea18",
+        "PackageVersion": "1.0.0",
+        "Name": "DgBaseService"
+      },
+      {
+        "UId": "df8d3d22-39e6-b335-1031-b0b7a094e783",
+        "PackageVersion": "1.0.0",
+        "Name": "DgDMSIntegration"
+      }
+    ]
+  }
+}

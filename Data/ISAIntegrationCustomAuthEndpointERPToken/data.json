@@ -1,0 +1,130 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4b309c01-70cc-4634-8005-97f5bc9a35e0"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "client_secret"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "SW6VoLTnpfueWDxxH4fUAkcAPKrmWS0u"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "3ce85c3b-9a00-4671-8dfc-1c928fa403ac",
+          "DisplayValue": "Token"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "81a6b5dc-a05f-4e35-abb2-9dbaf2694060"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "grant_type"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "client_credentials"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "c8378bc0-70df-44f7-8772-7e2f5645de56",
+          "DisplayValue": "Token"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "88931356-b4c5-4ca4-9b83-0ab2a58cbd85"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "client_id"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "mw-nccf-user"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "3ce85c3b-9a00-4671-8dfc-1c928fa403ac",
+          "DisplayValue": "Token"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "b5aaea8b-641e-4188-97a9-5f27af02ecf9"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "client_secret"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "SW6VoLTnpfueWDxxH4fUAkcAPKrmWS0u"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "c8378bc0-70df-44f7-8772-7e2f5645de56",
+          "DisplayValue": "Token"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "da507d97-0dce-4785-8a51-4f40dfe9d13a"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "grant_type"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "client_credentials"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "3ce85c3b-9a00-4671-8dfc-1c928fa403ac",
+          "DisplayValue": "Token"
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "e5aa398c-ac44-4432-be45-8755a4e628ff"
+        },
+        {
+          "SchemaColumnUId": "1ff27dac-ef09-b87c-a2e8-01b70dbeec72",
+          "Value": "client_id"
+        },
+        {
+          "SchemaColumnUId": "d2d817fb-111e-3bf3-23d7-59fef70f37b2",
+          "Value": "mw-nccf-user"
+        },
+        {
+          "SchemaColumnUId": "f65dd3e1-5eb4-edd2-9d16-bbad36004001",
+          "Value": "c8378bc0-70df-44f7-8772-7e2f5645de56",
+          "DisplayValue": "Token"
+        }
+      ]
+    }
+  ]
+}

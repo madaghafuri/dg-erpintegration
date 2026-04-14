@@ -1,0 +1,9 @@
+﻿{
+  "Descriptor": {
+    "UId": "7b5ed4bc-8cf3-4203-b6b8-3015597c5d05",
+    "Name": "DgSendToERPService",
+    "ModifiedOnUtc": "\/Date(1741769344000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Send To ERP"
+  }
+}

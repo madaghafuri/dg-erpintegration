@@ -1,0 +1,106 @@
+= MetaData.Schema.UId "f5f51ddd-0024-4103-9a82-1d938fd47475"
+= MetaData.Schema.A2 "DgERPCustomerInfo"
+= MetaData.Schema.A5 "c4ff659d-0350-44c3-ab9a-3f891d95895c"
+= MetaData.Schema.B6 "f28e6f00-f42e-256d-7c97-4397f80598bf"
+= MetaData.Schema.B8 "8.0.9.1582"
+= MetaData.Schema.EG1.UId "63495e53-8cb7-41fa-a90f-9a2d42044329"
+= MetaData.Schema.EG1.A2 "DgEntity_f17718cEventsProcess"
+= MetaData.Schema.EG1.A5 "c4ff659d-0350-44c3-ab9a-3f891d95895c"
++ MetaData.Schema.EG1.B8 "8.0.9.1582"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D2 {
+  "UId": "dbb4d1b3-d706-0627-485e-ab7300e63475",
+  "A2": "DgIdNumber",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "a2d8a0ea-357d-6853-013a-1f9cacee1d87",
+  "A2": "DgSubscriberType",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "dbe60bc7-06b8-4e42-9d5a-193f115527aa",
+  "E6": true,
+  "E17": "DgSubscriberTypeId",
+  "E18": "DgSubscriberTypeName"
+}
++ MetaData.Schema.D2 {
+  "UId": "28ff7ff7-7432-0974-8c1c-2a46836677a7",
+  "A2": "DgERPCustomerCode",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "071e4424-8bfa-537c-26c5-135f903f7dea",
+  "A2": "DgIdType",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "da208e14-0a21-d506-20ae-a571fca7d0c5",
+  "A2": "DgCustomerName",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","dbb4d1b3-d706-0627-485e-ab7300e63475","a2d8a0ea-357d-6853-013a-1f9cacee1d87","28ff7ff7-7432-0974-8c1c-2a46836677a7","071e4424-8bfa-537c-26c5-135f903f7dea","da208e14-0a21-d506-20ae-a571fca7d0c5"]
++ MetaData.Schema.D6 {
+  "UId": "9f2b6b61-0c30-4147-89ea-f519fe26bb56",
+  "A2": "IndexIdNumber",
+  "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+  "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+  "F1": false,
+  "F4": [
+    {
+      "UId": "604a6d4f-ea49-156d-66d1-e1bca01ec00a",
+      "A2": "IndexColumn_DgIdNumber",
+      "A3": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+      "A4": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+      "A5": "c4ff659d-0350-44c3-ab9a-3f891d95895c",
+      "G1": "dbb4d1b3-d706-0627-485e-ab7300e63475"
+    }
+  ]
+}
+~ MetaData.Schema.D6 ["9f2b6b61-0c30-4147-89ea-f519fe26bb56"]
+= MetaData.Schema.D20.A2 "DgERPCustomerInfoEvents"
+= MetaData.Schema.D36.A3 "f5f51ddd-0024-4103-9a82-1d938fd47475"
+= MetaData.Schema.D36.BS1 false
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

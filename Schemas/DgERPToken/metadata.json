@@ -1,0 +1,17 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "4ac10c3a-db31-4b7d-be0d-cde07eceba70",
+      "A2": "DgERPToken",
+      "A5": "5c50e5db-67ad-4953-90a0-d3eb8b6c7e30",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "f28e6f00-f42e-256d-7c97-4397f80598bf",
+      "B8": "8.2.0.4183",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3",
+      "HD2": "using System;\r\nusing System.Collections.Generic;\r\nusing Newtonsoft.Json;\r\nusing Terrasoft.Core;\r\nusing Terrasoft.Core.Store;\r\nusing DgIntegration.DgDMS;\r\n\r\nnamespace DgIntegration.DgERP\r\n{\r\n    public class ERPToken\r\n    {\r\n        protected UserConnection UserConnection;\r\n        protected string SessionKey = \"ERP-TOKEN\";\r\n        public ERPToken(UserConnection userConnection)\r\n        {\r\n            this.UserConnection = userConnection;\r\n        }\r\n\r\n        protected bool IsExpired(DateTime time, int expire)\r\n        {\r\n            return DateTime.Compare(time.AddSeconds(expire), DateTime.UtcNow) <= 0;\r\n        }\r\n\r\n        public string GetCacheToken() {\r\n            var TokenCache = UserConnection.SessionData.GetValue<string>(SessionKey);\r\n            if (string.IsNullOrEmpty(TokenCache)) {\r\n                return null;\r\n            }\r\n\r\n            var TokenData = JsonConvert.DeserializeObject<Dictionary<string, string>>(TokenCache);\r\n            var time = DateTime.Parse(TokenData[\"modified_at\"]);\r\n            var expire = int.Parse(TokenData[\"expires_in\"]);\r\n\r\n            if (IsExpired(time, expire)) {\r\n                return null;\r\n            }\r\n\r\n            return TokenData[\"access_token\"];\r\n        }\r\n\r\n        public void UpdateCacheToken(string Token, long Expire)\r\n        {\r\n\t\t\tvar tokenData = new Dictionary<string, string>();\r\n            tokenData[\"access_token\"] = Token;\r\n            tokenData[\"modified_at\"] = DateTime.UtcNow.ToString();\r\n            tokenData[\"expires_in\"] = Expire.ToString();\r\n\r\n            UserConnection.SessionData[this.SessionKey] = JsonConvert.SerializeObject(tokenData);\r\n        }\r\n\r\n        public virtual TokenRequest GetParam(string ClientId, string ClientSecret, string GrantType)\r\n        {\r\n            if(string.IsNullOrEmpty(ClientId)) {\r\n                throw new Exception(\"Client Id cannot be null or empty\");\r\n            }\r\n\r\n            if(string.IsNullOrEmpty(ClientSecret)) {\r\n                throw new Exception(\"Client Secret cannot be null or empty\");\r\n            }\r\n\r\n            if(string.IsNullOrEmpty(GrantType)) {\r\n                throw new Exception(\"Grant Type cannot be null or empty\");\r\n            }\r\n\r\n            return new TokenRequest() {\r\n                client_id = ClientId,\r\n                client_secret = ClientSecret,\r\n                grant_type = GrantType\r\n            };\r\n        }\r\n    }\r\n} "
+    }
+  }
+}

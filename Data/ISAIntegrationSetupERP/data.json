@@ -1,0 +1,21 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "4b68ce58-fe72-46ae-978d-7dae5259318b"
+        },
+        {
+          "SchemaColumnUId": "22d97f89-649b-4724-a9ec-8e6b6837fa86",
+          "Value": "ERP"
+        },
+        {
+          "SchemaColumnUId": "2f9f8820-c24e-211d-0a14-11c5e7ee8712",
+          "Value": "061d783d-3a9d-417a-938f-fc30e4ecc5df",
+          "DisplayValue": "Staging"
+        }
+      ]
+    }
+  ]
+}

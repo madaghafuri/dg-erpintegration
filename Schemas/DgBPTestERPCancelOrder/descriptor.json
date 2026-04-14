@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "11959d60-fa58-4d11-b7ad-06e6a77c1824",
+    "Name": "DgBPTestERPCancelOrder",
+    "ModifiedOnUtc": "\/Date(1772162286000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "[Test] ERP Cancel Order",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "8e3ea8c4-3b89-46d2-804a-aaef469485d1",
+    "Name": "DgBPTestERPNewCustomer",
+    "ModifiedOnUtc": "\/Date(1760932761000)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "[Test] ERP New Customer",
+    "DependsOn": []
+  }
+}

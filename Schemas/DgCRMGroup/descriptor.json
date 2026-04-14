@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "75e14e00-8df1-49ca-b6fe-3935b2890f3d",
+    "Name": "DgCRMGroup",
+    "ModifiedOnUtc": "\/Date(1761033498000)\/",
+    "Parent": {
+      "UId": "27932985-1044-4c0c-86ba-c3c526d8ce67",
+      "Name": "DgCRMGroup"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "CRM Group",
+    "DependsOn": []
+  }
+}

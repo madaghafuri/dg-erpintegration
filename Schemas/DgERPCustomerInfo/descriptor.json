@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "f5f51ddd-0024-4103-9a82-1d938fd47475",
+    "Name": "DgERPCustomerInfo",
+    "ModifiedOnUtc": "\/Date(1768896482000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "ERP Customer Information",
+    "DependsOn": []
+  }
+}
